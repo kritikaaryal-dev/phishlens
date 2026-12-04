@@ -1,0 +1,16 @@
+Received: from mx0.paypal.com (mx0.paypal.com [192.0.2.44]) by mx.acme.example
+Authentication-Results: mx.acme.example; spf=pass smtp.mailfrom=paypal.com;
+ dkim=pass header.d=paypal.com; dmarc=pass header.from=paypal.com
+From: PayPal <service@paypal.com>
+To: Alex Morgan <alex.morgan@acme.example>
+Subject: Receipt for your payment to Example Store
+Date: Tue, 01 Dec 2026 09:14:22 -0600
+Message-ID: <receipt-88412@paypal.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello Alex Morgan,
+
+You sent a payment of $24.99 USD to Example Store.
+View the details in your activity: https://www.paypal.com/myaccount/activity

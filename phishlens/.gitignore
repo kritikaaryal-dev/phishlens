@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+report.html
+iocs.csv
+*.json

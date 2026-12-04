@@ -1,0 +1,37 @@
+Received:
+ from mail.acme.example (mail.acme.example [192.0.2.10]) by mx.acme.example
+Authentication-Results: mx.acme.example; spf=pass smtp.mailfrom=acme.example;
+ dkim=pass header.d=acme.example; dmarc=pass header.from=acme.example
+From: Acme News <news@acme.example>
+To: Alex Morgan <alex.morgan@acme.example>
+Subject: Acme Monthly: December product updates
+Date: Tue, 01 Dec 2026 09:14:22 -0600
+Message-ID: <20261201.news.4471@acme.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1307423392660605672=="
+
+--===============1307423392660605672==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hi Alex,
+
+Here are this month's updates from the Acme team.
+Read more: https://www.acme.example/blog/december-updates
+
+Thanks,
+Acme
+
+--===============1307423392660605672==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hi Alex,</p>
+<p>Here are this month's updates from the Acme team.</p>
+<p><a href=3D"https://www.acme.example/blog/december-updates">Read the Decemb=
+er updates</a></p>
+<p>Thanks,<br>Acme</p></body></html>
+
+--===============1307423392660605672==--

@@ -1,0 +1,34 @@
+Received: from relay.mailer.test (unknown [198.51.100.24]) by mx.acme.example
+Authentication-Results: mx.acme.example; spf=softfail
+ smtp.mailfrom=ms-office365-alerts.test; dkim=none; dmarc=none
+From: "Microsoft 365" <no-reply@ms-office365-alerts.test>
+To: Alex Morgan <alex.morgan@acme.example>
+Subject: You have 1 new voicemail (0:42)
+Date: Tue, 01 Dec 2026 09:14:22 -0600
+Message-ID: <vm-7731@relay.mailer.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8744128590138692876=="
+
+--===============8744128590138692876==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+You received a new voicemail.
+
+Open the attached message to listen. If it does not open, sign in to your mai=
+lbox here:
+http://198.51.100.24/owa/auth/login.aspx
+
+Microsoft 365
+
+--===============8744128590138692876==
+Content-Type: text/html
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Voicemail_Message_0042.htm"
+MIME-Version: 1.0
+
+PGh0bWw+PGJvZHk+PGgzPlNpZ24gaW4gdG8gbGlzdGVuPC9oMz48Zm9ybT5FbWFpbCA8aW5wdXQ+
+IFBhc3N3b3JkIDxpbnB1dCB0eXBlPXBhc3N3b3JkPjwvZm9ybT48IS0tIGhhcm1sZXNzIHNhbXBs
+ZSAtLT48L2JvZHk+PC9odG1sPg==
+
+--===============8744128590138692876==--
